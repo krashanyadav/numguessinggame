@@ -1,4 +1,4 @@
-const HISTORY_API_URL = "http://localhost:5000/api";
+const HISTORY_API_URL = "https://numguessinggame.onrender.com/api";
 const historyToken = localStorage.getItem("token");
 
 if (!historyToken) {

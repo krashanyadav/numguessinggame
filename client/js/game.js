@@ -1,4 +1,4 @@
-const GAME_API_URL = "http://localhost:5000/api";
+const GAME_API_URL = "https://numguessinggame.onrender.com/api";
 
 const authButtons = document.querySelector("#authButtons");
 const userButtons = document.querySelector("#userButtons");

@@ -1,4 +1,4 @@
-const PROFILE_API_URL = "http://localhost:5000/api";
+const PROFILE_API_URL = "https://numguessinggame.onrender.com/api";
 const profileToken = localStorage.getItem("token");
 
 if (!profileToken) {
