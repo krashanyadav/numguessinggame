@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | GuessIt</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+    <div class="auth-card">
+        <h1>My <span>Profile</span></h1>
+        <p>Manage your account information.</p>
+        <form id="profileForm">
+            <input type="text" id="name" placeholder="Your Name" required minlength="2">
+            <input type="email" id="email" placeholder="Your Email" required>
+            <input type="password" id="currentPassword" placeholder="Current password (only to change password)" autocomplete="current-password">
+            <input type="password" id="password" placeholder="New password (optional)" minlength="6" autocomplete="new-password">
+            <button type="submit">Update Profile</button>
+        </form>
+        <p id="profileMessage" role="status"></p>
+        <a href="index.html">← Back to Game</a>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="js/profile.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NumGuessing | GuessIt</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Guess<span>It.</span></div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#game">Play Game</a>
+            <a href="history.html">History</a>
+            <a href="profile.html">Profile</a>
+        </div>
+        <div id="authButtons">
+            <a href="login.html" class="nav-btn">Login</a>
+            <a href="register.html" class="nav-btn">Register</a>
+        </div>
+        <div id="userButtons" style="display:none;">
+            <span id="welcomeUser"></span>
+            <button class="nav-btn" id="logoutBtn" type="button">Logout</button>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="tag">🎮 CHALLENGE YOUR MIND</span>
+                <h1>Can You Guess<br>The <span>Right Number?</span></h1>
+                <p>Test your intelligence and luck. Guess the hidden number between 1 and 100 in 10 attempts.</p>
+                <a href="#game" class="play-btn">Start Playing →</a>
+            </div>
+            <div class="hero-card">
+                <div class="card-icon">🎯</div>
+                <h2>Number Challenge</h2>
+                <p>One secret number. Ten chances.</p>
+                <div class="number-preview">?</div>
+                <span>Are you ready?</span>
+            </div>
+        </section>
+
+        <section class="game-section" id="game">
+            <div class="section-heading">
+                <span class="tag">LET'S PLAY</span>
+                <h2>Number Guessing Game</h2>
+                <p>Guess a number between 1 and 100.</p>
+            </div>
+            <div class="game-card">
+                <div class="game-top">
+                    <div><span class="small-label">GAME LEVEL</span><h3>Easy Mode</h3></div>
+                    <div class="level-icon">🏆</div>
+                </div>
+                <div class="secret-number" id="secretNumber">?</div>
+                <h3 class="game-question">What's your guess?</h3>
+                <p class="game-description">Enter a number between 1 and 100</p>
+                <div class="input-group">
+                    <input type="number" id="guessInput" placeholder="Enter your number" min="1" max="100">
+                    <button id="guessBtn" type="button">Guess</button>
+                </div>
+                <p id="message" class="message">Good luck! Start guessing.</p>
+                <div class="stats">
+                    <div class="stat-box"><span id="attempts">0</span><small>Attempts</small></div>
+                    <div class="stat-box"><span id="remaining">10</span><small>Remaining</small></div>
+                </div>
+                <button class="restart-btn" id="restartBtn" type="button">↻ Restart Game</button>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <span class="tag">ABOUT THE GAME</span>
+            <h2>How to Play?</h2>
+            <div class="rules">🎯 Choose a number between 1 and 100.</div>
+            <div class="rules">⬇️ Get hints if your guess is too high or low.</div>
+            <div class="rules">🏆 Find the correct number within 10 attempts.</div>
+        </section>
+    </main>
+    <footer>© 2026 NumGuessing. Made with HTML, CSS and JavaScript.</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>

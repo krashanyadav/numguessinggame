@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game History | GuessIt</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+    <div class="auth-card" style="max-width:560px;">
+        <h1>Game <span>History</span></h1>
+        <p>Your previous game performance.</p>
+        <div class="stats">
+            <div class="stat-box"><span id="totalGames">0</span><small>Total Games</small></div>
+            <div class="stat-box"><span id="wins">0</span><small>Wins</small></div>
+            <div class="stat-box"><span id="bestScore">0</span><small>Best Score</small></div>
+        </div>
+        <div id="historyList"></div>
+        <p id="historyMessage" role="status"></p>
+        <a href="index.html">← Back to Game</a>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="js/history.js"></script>
+</body>
+</html>

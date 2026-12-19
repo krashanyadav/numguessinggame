@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | GuessIt</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+    <div class="auth-card">
+        <h1>Guess<span>It.</span></h1>
+        <h2>Welcome Back!</h2>
+        <p>Login to continue playing.</p>
+        <form id="loginForm">
+            <input type="email" id="email" placeholder="Email Address" required autocomplete="email">
+            <input type="password" id="password" placeholder="Password" required autocomplete="current-password">
+            <button type="submit">Login</button>
+        </form>
+        <p id="authMessage" role="alert"></p>
+        <p class="auth-bottom">Don't have an account? <a href="register.html">Register</a></p>
+        <a href="index.html">← Back to Home</a>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

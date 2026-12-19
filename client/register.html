@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | GuessIt</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+    <div class="auth-card">
+        <h1>Guess<span>It.</span></h1>
+        <h2>Create Account</h2>
+        <p>Join the game and challenge yourself.</p>
+        <form id="registerForm">
+            <input type="text" id="name" placeholder="Full Name" required minlength="2" autocomplete="name">
+            <input type="email" id="email" placeholder="Email Address" required autocomplete="email">
+            <input type="password" id="password" placeholder="Password (minimum 6 characters)" required minlength="6" autocomplete="new-password">
+            <button type="submit">Create Account</button>
+        </form>
+        <p id="authMessage" role="alert"></p>
+        <p class="auth-bottom">Already have an account? <a href="login.html">Login</a></p>
+        <a href="index.html">← Back to Home</a>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>
