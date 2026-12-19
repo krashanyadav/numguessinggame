@@ -13,7 +13,9 @@ app.use(express.json({ limit: "10kb" }));
 
 app.get("/api/health", (req, res) => {
     res.status(200).json({ success: true, message: "NumGuessing API is running" });
+    
 });
+
 
 app.use("/api/auth", require("./route/authRoute"));
 app.use("/api/user", require("./route/userRoute"));
